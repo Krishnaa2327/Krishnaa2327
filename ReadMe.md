@@ -3,13 +3,13 @@
 ![Neon Name](https://readme-typing-svg.herokuapp.com?font=Press+Start+2P\&size=20\&pause=1500\&color=38B2AC\&width=900\&lines=KRISHNA+CHAUDHARI;CODE.+BUILD.+BREAK.+REPEAT.)
 
 #  Core
-
+```
 🔭 Building real projects that survive production, not just demos
 🌱 Learning systems the hard way — through bugs and fixes
 💬 Ask me about Python, C++, or why the system failed at 2 AM
 📚 Build → Break → Fix → Repeat
 ⚡ Drawn to problems without obvious solutions
-
+```
 ## 🌐 Socials:
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram\&logoColor=white)](https://instagram.com/krishhh_x.27) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin\&logoColor=white)](https://linkedin.com/in/krishna-chaudhari-b386702bb) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail\&logoColor=white)](mailto:krishnachaudhari0205@gmail.com)
