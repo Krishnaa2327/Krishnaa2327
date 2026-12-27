@@ -25,7 +25,7 @@ I'm a final-year B.E. Artificial Intelligence & Data Science student at MMCOE, P
 
 ## Selected projects
 
-### GraphTrace AI — Software Intelligence Platform
+### [GraphTrace AI — Software Intelligence Platform](https://github.com/omkardeshmukh123/GraphTrace-AI)
 
 *Final-year team project · In development*
 
